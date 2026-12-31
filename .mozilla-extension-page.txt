@@ -1,0 +1,43 @@
++ Name
+--------------------------------------------------------------
+Reddit Auto Show More Comments
+
+
++ Summary
+--------------------------------------------------------------
+Automatically clicks 'X more replies' and 'View more comments' buttons on Reddit.
+
+This is a fork of the original Chrome extension by alythobani (Aly Thobani) at GitHub.
+
+
++ Product Page Description (About this extension)
+--------------------------------------------------------------
+A simple Firefox extension that automatically shows more Reddit comments by default, without needing to manually click the numerous "(+) X more replies" and "View more comments" buttons scattered throughout threads.
+
+◼ FEATURES
+ ● Automatically clicks all "(+) X more replies" and "View more comments"
+  buttons.
+ ● Does *not* click the "(+) X more replies" buttons that are external links to
+  partial comment threads - you may still see these on the page.
+ ● Throttles clicks to avoid Reddit's "HTTP 429 Too Many Requests" errors.
+  Choose a rate profile from fastest to slowest in the options.
+
+
++ Categories
+--------------------------------------------------------------
+Appearance, Social & Communication
+
++ Tags
+--------------------------------------------------------------
+Reddit
+
+
++ Manage Version - Version Notes
+--------------------------------------------------------------
+**Changes**
+
+* Added throttling of comment expansion (clicks) to avoid Reddit's HTTP 429 Too Many Requests errors.
+* Added a rate profile option (Turbo, Aggressive, Balanced, Measured, Cautious) to control how fast comments are expanded. The default is Balanced.
+* Changed comment expansion to a rate-limited queue that clicks only comments near the viewport.
+* Reorganized the options page into sections and restyled it to match the browser's light and dark theme.
+* Removed the unthrottled click-all on every DOM mutation.
