@@ -8,14 +8,29 @@
 </head>
 <body>
 	<main class="page">
-		<h1>Reddit Auto Show More Comments</h1>
-		<label class="option-card" for="expand-collapsed-threads">
-			<input id="expand-collapsed-threads" type="checkbox">
-			<span class="option-copy">
-				<span class="option-label">Also automatically expand collapsed comments threads</span>
-				<span class="option-description">Expands comment threads that were minimized or hidden by default</span>
-			</span>
-		</label>
+		<section class="section">
+			<h2 class="section-title">Performance</h2>
+			<div class="option-card">
+				<div class="option-row">
+					<label class="option-label" for="rate-profile">Rate profile:</label>
+					<div class="select-wrap">
+						<select id="rate-profile" aria-describedby="rate-profile-description"></select>
+					</div>
+				</div>
+				<span id="rate-profile-description" class="option-description">How fast comments are expanded. Faster profiles are more likely to hit Reddit's rate limits</span>
+			</div>
+		</section>
+
+		<section class="section">
+			<h2 class="section-title">Behavior</h2>
+			<label class="option-card option-card--toggle" for="expand-collapsed-threads">
+				<span class="option-copy">
+					<span class="option-label">Also automatically expand collapsed comments threads</span>
+					<span class="option-description">Expands comment threads that were minimized or hidden by default</span>
+				</span>
+				<input id="expand-collapsed-threads" class="switch" type="checkbox" role="switch">
+			</label>
+		</section>
 	</main>
 
 	<script src="common.js"></script>
